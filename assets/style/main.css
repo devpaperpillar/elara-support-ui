@@ -1,4 +1,68 @@
-/* Font Face Declarations */
+/* Font Face Declarations — TWKEverett */
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-Hairline.otf") format("opentype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-HairlineItalic.otf") format("opentype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-Ultralight.otf") format("opentype");
+  font-weight: 150;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-UltralightItalic.otf") format("opentype");
+  font-weight: 150;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-Thin.otf") format("opentype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-ThinItalic.otf") format("opentype");
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-LightItalic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
 @font-face {
   font-family: "TWKEverett";
   src: url("../fonts/twk/TWKEverett-Regular.otf") format("opentype");
@@ -8,10 +72,155 @@
 }
 
 @font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-RegularItalic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-Medium.otf") format("opentype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-MediumItalic.otf") format("opentype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-BoldItalic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-Extrabold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-ExtraboldItalic.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-BlackItalic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-Super.otf") format("opentype");
+  font-weight: 950;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TWKEverett";
+  src: url("../fonts/twk/TWKEverett-SuperItalic.otf") format("opentype");
+  font-weight: 950;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Font Face Declarations — NoeDisplay */
+@font-face {
   font-family: "NoeDisplay";
   src: url("../fonts/noe/NoeDisplay-Regular.ttf") format("truetype");
   font-weight: 400;
   font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NoeDisplay";
+  src: url("../fonts/noe/NoeDisplay-RegularItalic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NoeDisplay";
+  src: url("../fonts/noe/NoeDisplay-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NoeDisplay";
+  src: url("../fonts/noe/NoeDisplay-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NoeDisplay";
+  src: url("../fonts/noe/NoeDisplay-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NoeDisplay";
+  src: url("../fonts/noe/NoeDisplay-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NoeDisplay";
+  src: url("../fonts/noe/NoeDisplay-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NoeDisplay";
+  src: url("../fonts/noe/NoeDisplay-BlackItalic.ttf") format("truetype");
+  font-weight: 900;
+  font-style: italic;
   font-display: swap;
 }
 
@@ -44,6 +253,9 @@ h6 {
   justify-content: center;
   overflow: hidden;
   color: #fff;
+  background-image: url('../../assets/image/background.png');
+  background-size: cover;
+  background-position: center;
 }
 
 .bg {
@@ -56,9 +268,9 @@ h6 {
 .hero {
   position: relative;
   text-align: center;
-  padding: 56px 24px;
   max-width: 800px;
   width: 100%;
+  padding: 0 30px;
 }
 
 /* Brand Logo */
@@ -68,14 +280,19 @@ h6 {
   letter-spacing: 0.4rem;
   font-size: 28px;
   line-height: 1;
+  width: 104px;
+  margin-bottom: 36px;
 }
 
 /* Typography */
 .title {
   font-family: "NoeDisplay", serif;
-  font-weight: 600;
-  line-height: 1.1;
+  font-weight: 500;
+  font-size: 42px;
+  line-height: 110%;
   color: #fff;
+  max-width: 440px;
+  margin: 0 auto 36px;
 }
 
 .subtitle {
@@ -94,22 +311,25 @@ h6 {
   align-items: center;
   justify-content: center;
   border: 0;
-  border-radius: 999px;
+  border-radius: 100px;
   height: 48px;
   background: #5F214D;
-  color: #fff;
-  font-weight: 600;
+  color: #FFFFFF;
+  font-weight: 500;
   font-size: 14px;
-  box-shadow: 0 8px 20px rgba(126, 36, 94, 0.35);
+  line-height: 140%;
+  letter-spacing: -0.01em;
+  box-shadow: 0px 7px 14px rgba(95, 33, 77, 0.25);
   cursor: pointer;
-  width: 100%;
+  width: 224px;
+  padding: 0px 16px;
   text-decoration: none;
-  margin: 0 auto;
+  margin: 0 auto 16px;
   transition: box-shadow 0.2s, opacity 0.2s;
 }
 
 .cta:hover {
-  box-shadow: 0 12px 28px rgba(126, 36, 94, 0.45);
+  box-shadow: 0px 10px 20px rgba(95, 33, 77, 0.35);
 }
 
 .cta:active {
@@ -127,4 +347,98 @@ h6 {
 .cta.disabled:hover,
 .cta:disabled:hover {
   box-shadow: none;
+}
+
+/* Instruction Text */
+.instruction {
+  font-family: "TWKEverett", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 140%;
+  text-align: center;
+  letter-spacing: -0.01em;
+  color: #FFFFFF;
+  max-width: 440px;
+  margin: 0 auto 36px;
+}
+
+/* Notice & Support */
+.notice,
+.support {
+  font-family: "TWKEverett", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 140%;
+  text-align: center;
+  letter-spacing: -0.01em;
+  color: #FFFFFF;
+  margin: 0 auto;
+}
+
+.notice {
+  margin-bottom: 10px;
+}
+
+.support-link {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.support-link:hover {
+  opacity: 0.85;
+}
+
+/* Divider */
+.divider {
+  width: 100%;
+  max-width: 348px;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+  margin: 36px auto;
+}
+
+/* Social Links */
+.social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.social-link {
+  color: rgba(255, 255, 255, 0.85);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s;
+}
+
+.social-link:hover {
+  opacity: 0.7;
+}
+
+.social-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+/* Footer */
+.copyright,
+.footer-note {
+  font-family: "TWKEverett", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 140%;
+  text-align: center;
+  letter-spacing: -0.01em;
+  color: #FFFFFF;
+  margin: 0 auto;
+}
+
+.copyright {
+  margin-bottom: 20px;
 }
